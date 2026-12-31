@@ -1,9 +1,9 @@
 import SectionHeading from "../components/SectionHeading";
 import ProjectCard from "../components/ProjectCard";
 import { portfolio } from "../data/portfolio";
-import taskFlowImage from "../assets/task-flow.PNG";
-import chatImage from "../assets/chat-me.PNG";
-import kanbanImage from "../assets/mini-kanban.PNG";
+import taskFlowImage from "../assets/task-flow.png";
+import chatImage from "../assets/chat-me.png";
+import kanbanImage from "../assets/mini-kanban.png";
 import { ArrowUpRight } from "lucide-react";
 
 const projectImages = [
