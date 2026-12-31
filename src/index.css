@@ -1,0 +1,104 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #94a3b8;
+  background: #0a192f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0a192f;
+}
+
+::selection {
+  background: #5eead4;
+  color: #0a192f;
+}
+
+a {
+  text-decoration: none;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.section-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #5eead4;
+}
+
+.section-title {
+  color: #ccd6f6;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.glass-line {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.project-card {
+  transition: background 250ms ease, transform 250ms ease;
+}
+
+.project-card:hover {
+  background: rgba(30, 58, 90, 0.35);
+}
+
+.project-card:hover .project-title {
+  color: #5eead4;
+}
+
+.project-card:hover .project-arrow {
+  transform: translate(4px, -4px);
+  color: #5eead4;
+}
+
+.project-arrow {
+  transition: transform 200ms ease, color 200ms ease;
+}
+
+.skill-tag {
+  background: rgba(45, 212, 191, 0.1);
+  color: #5eead4;
+  border-radius: 3px;
+  padding: 5px 11px;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+}
+
+.sidebar-link {
+  transition: color 200ms ease;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  color: #5eead4;
+}
+
+@media (max-width: 1023px) {
+  html {
+    scroll-padding-top: 90px;
+  }
+}
